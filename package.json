@@ -18,7 +18,7 @@
 "license": "MIT",
 "dependencies": {
 "@hapi/boom": "10.0.1",
-"@whiskeysockets/baileys": "https://github.com/t3rri-1/Baileys/archive/refs/tags/v1.1.16.tar.gz",
+"@whiskeysockets/baileys": "7.0.0-rc14",
 "@elevenlabs/elevenlabs-js": "^2.29.0",
 "wa-sticker-formatter": "^4.4.4",
 "axios": "1.6.0",
